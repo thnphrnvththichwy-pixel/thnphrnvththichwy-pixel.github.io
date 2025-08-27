@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>แอป X - ข่าวสารล่าสุด</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: 'Segoe UI', sans-serif;
+            background-color: #f4f4f4;
+            color: #333;
+        }
+
+        header {
+            background-color: #1e88e5;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+
+        nav {
+            background-color: #1565c0;
+            display: flex;
+            justify-content: center;
+            padding: 10px 0;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 20px;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            text-decoration: underline;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: auto;
+            padding: 20px;
+        }
+
+        .news-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 20px;
+        }
+
+        .news-card {
+            background-color: white;
+            border-radius: 8px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+            overflow: hidden;
+            transition: transform 0.2s ease;
+        }
+
+        .news-card:hover {
+            transform: scale(1.02);
+        }
+
+        .news-card img {
+            width: 100%;
+            height: 180px;
+            object-fit: cover;
+        }
+
+        .news-content {
+            padding: 15px;
+        }
+
+        .news-title {
+            font-size: 18px;
+            margin-bottom: 10px;
+            font-weight: bold;
+        }
+
+        .news-desc {
+            font-size: 14px;
+            color: #666;
+        }
+
+        footer {
+            background-color: #1e88e5;
+            color: white;
+            text-align: center;
+            padding: 15px;
+            margin-top: 40px;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>แอป X</h1>
+        <p>ศูนย์รวมข่าวสารล่าสุด</p>
+    </header>
+
+    <nav>
+        <a href="#">หน้าแรก</a>
+        <a href="#">ข่าวทั้งหมด</a>
+        <a href="#">เกี่ยวกับเรา</a>
+        <a href="#">ติดต่อ</a>
+    </nav>
+
+    <div class="container">
+        <h2>ข่าวสารล่าสุด</h2>
+        <div class="news-grid">
+            <div class="news-card">
+                <img src="https://source.unsplash.com/featured/?technology" alt="ข่าว 1">
+                <div class="news-content">
+                    <div class="news-title">เทคโนโลยีใหม่ AI เปลี่ยนโลก</div>
+                    <div class="news-desc">AI กำลังพัฒนาอย่างรวดเร็วและเริ่มมีบทบาทในชีวิตประจำวัน...</div>
+                </div>
+            </div>
+            <div class="news-card">
+                <img src="https://source.unsplash.com/featured/?business" alt="ข่าว 2">
+                <div class="news-content">
+                    <div class="news-title">เศรษฐกิจไทยปี 2568 ฟื้นตัวแรง</div>
+                    <div class="news-desc">แนวโน้มเศรษฐกิจเริ่มมีสัญญาณที่ดีจากภาคการท่องเที่ยวและการส่งออก...</div>
+                </div>
+            </div>
+            <div class="news-card">
+                <img src="https://source.unsplash.com/featured/?environment" alt="ข่าว 3">
+                <div class="news-content">
+                    <div class="news-title">ฝุ่น PM 2.5 กลับมาอีกครั้ง</div>
+                    <div class="news-desc">กรมอุตุฯ เตือนประชาชนในเขตเมืองให้งดกิจกรรมนอกบ้าน...</div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        &copy; 2025 แอป X | พัฒนาโดย ทีมพัฒนาแอป X
+    </footer>
+
+</body>
+</html>
